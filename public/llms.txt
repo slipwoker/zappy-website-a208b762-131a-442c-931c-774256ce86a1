@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Velora merges luxury aesthetics with street culture. Explore premium streetwear featuring minimal design, timeless silhouettes, and statement pieces.
+
+### Lookbook
+https://example.com/lookbook
+Dive into Velora&#39;s latest lookbook showcasing nike sportswear club fleece hoodie styles, goorin bros trucker hats, and elevated everyday apparel.
+
+### About
+https://example.com/about
+Learn how Velora transforms premium fabrics into timeless statement pieces for modern, style-conscious consumers who demand luxury in every detail.
+
+### Contact
+https://example.com/contact
+Have questions about types of hats, hoodies, or our collections? Reach out to Velora and join a community that celebrates elevated street style.
+
+### Products
+https://example.com/products
+Our Products - Velora
+
+### Cart
+https://example.com/cart
+Your Cart
+
+### Checkout
+https://example.com/checkout
+Checkout
+
+### Login
+https://example.com/login
+Customer Login
+
+### Account
+https://example.com/account
+My Account
+
+### Order Success
+https://example.com/order-success
+Thank you for your order
+
+### Product Detail
+https://example.com/product/:slug
+Product Details - Velora
+
+### Category
+https://example.com/category/:slug
+Products - Velora
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
